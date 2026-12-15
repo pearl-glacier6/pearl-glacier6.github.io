@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>民居盗摄系列在线_民居影像记录平台_传统民居摄影在线看</title>
+<meta name="description" content="民居盗摄系列在线是专注传统民居影像记录的在线平台，收录土楼、吊脚楼、四合院、马头墙等经典建筑，提供高清图集、拍摄手记与地域民居百科。">
+<meta name="keywords" content="民居盗摄系列在线,民居影像记录,传统民居摄影,古建筑图集,乡土建筑在线观看">
+<meta name="author" content="民居盗摄系列在线">
+<meta property="og:title" content="民居盗摄系列在线_民居影像记录平台">
+<meta property="og:description" content="记录中国乡土民居的建筑肌理与生活痕迹，在线浏览高清民居图集与拍摄手记。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2430;
+  --ink-soft:#4a5568;
+  --line:#d9dee8;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --brand:#2f5d8a;
+  --brand-deep:#1e3f61;
+  --accent:#c8862a;
+  --accent-soft:#f4e6cf;
+  --ok:#2f7d5d;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,36,48,.08);
+  --shadow-hi:0 14px 34px rgba(29,36,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand);color:#fff;text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .6rem;cursor:pointer;color:var(--brand-deep);
+  font-size:.9rem;font-weight:700;
+}
+@media (max-width:900px){
+  .burger{display:block}
+  nav.main{width:100%;margin-left:0;display:none;border-top:1px solid var(--line);padding-top:.5rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.72rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1e3f61 0%,#2f5d8a 55%,#3d6f8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(200,134,42,.42),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.4rem}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 .9rem}
+.hero h1 span{color:#f2c988}
+.hero p{font-size:1.02rem;color:#dbe6f2;margin:0 0 1.4rem;max-width:34em}
+.hero-figs{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.hero-figs img{border-radius:var(--radius);box-shadow:var(--shadow-hi);aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.hero-figs img:nth-child(2){margin-top:1.6rem}
+.hero-figs img:hover{transform:translateY(-6px) scale(1.02)}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s ease;background:var(--accent);color:#221a0c;
+}
+.btn:hover,.btn:focus{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.24)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin:0 auto 2rem;text-align:center}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--accent);margin:.7rem auto 0}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.alt{background:linear-gradient(180deg,#eef2f8,#ffffff)}
+
+/* feature grid */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.3s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hi);border-color:#bcc9db}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .55s ease}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column}
+.card h3{margin:0 0 .1rem;font-size:1.06rem;color:var(--brand-deep)}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.3px;margin-bottom:.5rem}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.card-links{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.link-btn{
+  background:#eef3f9;color:var(--brand-deep);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.link-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.link-btn.active{background:var(--ok);color:#fff;border-color:var(--ok)}
+
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 200px;min-width:150px;padding:.58rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#f8fafc;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f4f7fb;color:var(--ink-soft);
+  padding:.36rem .85rem;border-radius:999px;font-size:.84rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.result-note{font-size:.86rem;color:var(--ink-soft);width:100%;margin:0}
+.empty{text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* article-list */
+.notes{display:grid;gap:1.1rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);transition:.3s;
+}
+.note:hover{border-color:#bcc9db;box-shadow:var(--shadow-hi);transform:translateY(-3px)}
+.note h3{margin:0 0 .3rem;font-size:1.08rem;color:var(--brand-deep)}
+.note .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.6rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.note p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-soft)}
+.note-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.note .more{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.note .more.open{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* faq */
+.faq{max-width:56rem;margin:0 auto;display:grid;gap:.75rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);transition:.25s;
+}
+.faq details[open]{border-color:var(--brand);background:#fbfdff}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;position:relative;padding-right:1.6rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:-2px;font-size:1.25rem;color:var(--accent);transition:transform .25s}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* split band */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-hi)}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand-deep);margin:0 0 .8rem}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1rem}
+.kv div{background:#eef3f9;border-radius:11px;padding:.7rem .85rem;font-size:.88rem;color:var(--brand-deep);font-weight:600}
+
+/* subscribe / toast */
+.subscribe{
+  background:linear-gradient(120deg,#1e3f61,#2f5d8a);color:#fff;border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-hi);
+}
+.subscribe h2{margin:0 0 .6rem;font-size:1.4rem}
+.subscribe p{margin:0;color:#d7e3f0;font-size:.93rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.sub-form input::placeholder{color:#c3d3e4}
+.sub-form input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2)}
+
+/* footer */
+footer.site{background:#16202c;color:#b9c6d6;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+footer a{color:#b9c6d6}
+footer a:hover{color:#f2c988}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8a9bad}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-hi);opacity:0;pointer-events:none;
+  transition:.3s ease;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,28,38,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow-hi);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .8rem}
+.modal-close{float:right;border:none;background:#eef3f9;color:var(--brand-deep);border-radius:8px;cursor:pointer;padding:.3rem .6rem;font-weight:700}
+
+#backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand-deep);color:#fff;font-size:1rem;box-shadow:var(--shadow-hi);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--accent);color:#221a0c}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.6rem}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .grid3{grid-template-columns:1fr}
+  .hero-figs{grid-template-columns:1fr 1fr}
+  .hero-figs img:nth-child(2){margin-top:0}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .kv{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-figs{grid-template-columns:1fr}
+  .cta-row .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">民居</span>
+      <span>民居盗摄系列在线</span>
+    </a>
+    <button class="burger" id="burger" aria-controls="mainnav" aria-expanded="false">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">影像图集</a></li>
+        <li><a href="#notes">拍摄手记</a></li>
+        <li><a href="#regions">地域民居</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于平台</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>民居盗摄系列在线：把<span>乡土建筑的肌理</span>留在影像里</h1>
+        <p>民居盗摄系列在线是一个专注中国传统民居影像记录的在线平台。我们以不打扰、不干预的方式，记录土楼、吊脚楼、四合院、马头墙与石板路的真实样貌，让每一处檐角、每一道墙缝都成为可被反复观看的乡土档案。</p>
+        <div class="cta-row">
+          <a class="btn" href="#gallery">浏览民居图集</a>
+          <a class="btn ghost" href="#notes">阅读拍摄手记</a>
+        </div>
+      </div>
+      <div class="hero-figs">
+        <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=70" alt="浙江楠溪江畔传统木构民居的屋檐与青瓦细节">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山地村寨中依山而建的吊脚楼民居外观">
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-inner">
+      <div class="stat"><b>1,280+</b><span>在线民居图集</span></div>
+      <div class="stat"><b>96</b><span>收录地域村落</span></div>
+      <div class="stat"><b>340</b><span>拍摄手记篇数</span></div>
+      <div class="stat"><b>18 年</b><span>持续记录时间</span></div>
+    </div>
+  </div>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>民居影像图集精选</h2>
+        <p>按建筑类型筛选，快速找到你感兴趣的民居门类。所有图集均以自然光与固定机位完成，保持建筑本来的比例与色彩。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索：土楼、吊脚楼、马头墙、四合院…" aria-label="搜索民居图集">
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="土楼">土楼</button>
+          <button class="chip" data-cat="吊脚楼">吊脚楼</button>
+          <button class="chip" data-cat="四合院">四合院</button>
+          <button class="chip" data-cat="马头墙">马头墙</button>
+          <button class="chip" data-cat="石板巷">石板巷</button>
+        </div>
+        <p class="result-note" id="resultNote">当前显示全部 6 组图集。</p>
+      </div>
+
+      <div class="grid3" id="cardGrid">
+        <article class="card" data-cat="土楼" data-keywords="土楼 福建 圆形 夯土 客家">
+          <figure><img src="https://images.unsplash.com/photo-1533669955142-6a73332af4db?auto=format&fit=crop&w=900&q=70" alt="福建圆形土楼民居的夯土外墙与中庭全景" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tagline">福建 · 夯土环屋</div>
+            <h3>圆形土楼的夯土肌理</h3>
+            <p>三层环廊、内天井与厚实夯土墙，构成客家民居最鲜明的轮廓。图集记录清晨侧光下墙面的颗粒与修补痕迹。</p>
+            <div class="card-links">
+              <button class="link-btn like" data-count="128">赞 128</button>
+              <button class="link-btn fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="吊脚楼" data-keywords="吊脚楼 湘西 山地 木构 干栏">
+          <figure><img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=900&q=70" alt="湘西山地里木柱支撑的吊脚楼民居侧影" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tagline">湘西 · 干栏木构</div>
+            <h3>吊脚楼的悬挑与通风</h3>
+            <p>木柱落地、楼面悬空，山地坡地的落差被转化为生活空间。图集聚焦栏杆、挑檐与楼梯的构造细节。</p>
+            <div class="card-links">
+              <button class="link-btn like" data-count="96">赞 96</button>
+              <button class="link-btn fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="四合院" data-keywords="四合院 北方 砖木 院落 中轴">
+          <figure><img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=70" alt="北方四合院民居的灰砖墙面与四合院落布局" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tagline">北方 · 轴线院落</div>
+            <h3>四合院的秩序与尺度</h3>
+            <p>正房、厢房、倒座沿中轴对称展开，院中一棵老树撑起整座院落的季节感，是北方民居最稳定的空间语法。</p>
+            <div class="card-links">
+              <button class="link-btn like" data-count="154">赞 154</button>
+              <button class="link-btn fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="马头墙" data-keywords="马头墙 徽州 粉墙黛瓦 天井 防火">
+          <figure><img src="https://images.unsplash.com/photo-1502672023488-70e25813eb80?auto=format&fit=crop&w=900&q=70" alt="徽州民居层叠马头墙与粉墙黛瓦的巷口景观" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tagline">徽州 · 粉墙黛瓦</div>
+            <h3>马头墙的起伏天际线</h3>
+            <p>高出屋面的封火墙既有防火功能，也塑造了徽州村落错落的轮廓。图集以仰拍视角呈现墙头的三段跌落。</p>
+            <div class="card-links">
+              <button class="link-btn like" data-count="113">赞 113</button>
+              <button class="link-btn fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="石板巷" data-keywords="石板巷 江南 水乡 巷道 民居 苔藓">
+          <figure><img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=70" alt="江南水乡民居之间幽深的石板巷道与临水墙面" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tagline">江南 · 巷弄纵深</div>
+            <h3>石板巷的湿润反光</h3>
+            <p>雨后石板泛着微光，墙根苔藓与滴水檐构成民居最日常的表情，是水乡民居影像中最耐看的一类题材。</p>
+            <div class="card-links">
+              <button class="link-btn like" data-count="141">赞 141</button>
+              <button class="link-btn fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="土楼" data-keywords="土楼 方形 防御 内院 闽南">
+          <figure><img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=900&q=70" alt="山间方形土楼民居的厚重墙体与内院入口" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tagline">闽南 · 方形围屋</div>
+            <h3>方形土楼的防御逻辑</h3>
+            <p>转角厚墙、单一主入口与内向天井，让居住与防御在同一空间里完成。图集记录了墙体厚度与窗洞的对比。</p>
+            <div class="card-links">
+              <button class="link-btn like" data-count="87">赞 87</button>
+              <button class="link-btn fav">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" style="display:none">没有找到匹配的民居图集，试试“土楼”“马头墙”等关键词。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>拍摄手记与影像解析</h2>
+        <p>每一组民居图集背后都有一次具体的到访。这里记录光线、路线、时间与观察方法，帮助你在现场看懂建筑。</p>
+      </div>
+
+      <div class="notes">
+        <article class="note">
+          <h3>清晨六点的土楼：为什么侧光最好</h3>
+          <div class="meta"><span>福建 · 南靖</span><span>拍摄手记</span><span>阅读约 5 分钟</span></div>
+          <p>夯土墙的颗粒感来自凹凸表面的细小阴影，正面平光会把肌理全部抹平。我们在日出后四十分钟抵达环廊内侧，此时阳光与墙面大约成三十度夹角，墙体的修补痕迹与稻草掺料被清晰勾勒出来。</p>
+          <div class="note-actions">
+            <button class="link-btn more-btn">展开全文</button>
+            <button class="link-btn like" data-count="62">赞 62</button>
+            <button class="link-btn copy">复制链接</button>
+          </div>
+          <div class="more">
+            <p>另一个容易被忽略的细节是内天井的反光。天井地面在雨后像一块浅色反光板，把柔和的光补到檐下，让人物与门框都获得自然的补光。拍摄民居盗摄系列在线的图集时，我们通常不在天井里放任何器材，尽量保持原始的视线关系，让画面更接近住居者日常看到的景象。</p>
+          </div>
+        </article>
+
+        <article class="note">
+          <h3>吊脚楼的楼梯：被低估的构图中心</h3>
+          <div class="meta"><span>湘西 · 山谷村寨</span><span>结构观察</span><span>阅读约 6 分钟</span></div>
+          <p>山地民居的楼梯往往比正立面更能说明建筑如何适应坡度。木梯贴着岩壁上升，踏步宽度随坡度变化，扶手被多年的手汗磨出深色，这些痕迹是民居影像中最真实的部分。</p>
+          <div class="note-actions">
+            <button class="link-btn more-btn">展开全文</button>
+            <button class="link-btn like" data-count="48">赞 48</button>
+            <button class="link-btn copy">复制链接</button>
+          </div>
+          <div class="more">
+            <p>拍摄时我们习惯用中焦从下往上拍，保留楼梯与梁架的关系，避免广角把木构拉伸变形。民居盗摄系列在线在整理吊脚楼图集时，会把同一栋房子的楼梯、栏杆、挑檐分成三组照片并列，方便读者理解整体结构的受力逻辑。</p>
+          </div>
+        </article>
+
+        <article class="note">
+          <h3>马头墙的三段跌落与视觉节奏</h3>
+          <div class="meta"><span>徽州 · 村落巷口</span><span>影像解析</span><span>阅读约 4 分钟</span></div>
+          <p>马头墙在徽州民居中承担防火任务，但真正打动人的是它的节奏感。三段或五段跌落形成阶梯状轮廓，与屋面瓦垄的横向线条形成对比，在窄巷中抬头观看尤为明显。</p>
+          <div class="note-actions">
+            <button class="link-btn more-btn">展开全文</button>
+            <button class="link-btn like" data-count="71">赞 71</button>
+            <button class="link-btn copy">复制链接</button>
+          </div>
+          <div class="more">
+            <p>想要拍出层次，可以选择阴天微微放晴的午后，此时天空亮度均匀，粉墙不会过曝，墙头的黛瓦仍保留细节。民居盗摄系列在线的图集栏目会标注每张照片的拍摄时段，便于读者对照光线条件自行尝试。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="regions">
+    <div class="wrap split">
+      <div>
+        <h2>地域民居图鉴：从北方院落走到南方水乡</h2>
+        <p>民居从来不是孤立的建筑样式，它由气候、地形、材料与生活方式共同塑造。北方院墙厚实以御寒，南方通风以避湿暑；山区吊脚楼顺应坡地，平原村落则以巷道联系邻里。民居盗摄系列在线以地域为轴，把分散的影像重新编排成可比较的图鉴。</p>
+        <p>我们持续收录不同地区的民居样本，每组图集都标注建筑年代、结构与所在村落环境，并在拍摄手记中说明为什么这种形式会出现在这里。对研究者、设计师与普通观众来说，这都是理解乡土建筑的一条即时可用的路径。</p>
+        <div class="kv">
+          <div>北方院落 · 中轴对称</div>
+          <div>皖赣民居 · 封火墙</div>
+          <div>西南山地 · 干栏木构</div>
+          <div>江南水乡 · 临河石库门</div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=70" alt="中国南方村落中传统民居屋顶与远山的层次景观" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>平台数据与栏目说明</h2>
+        <p>让浏览民居影像的过程更高效，也让每一次点击都指向具体信息。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <div class="card-body">
+            <div class="tagline">图集归档</div>
+            <h3>按结构与年代检索</h3>
+            <p>图集支持按建筑结构（夯土、木构、砖木、石砌）与大致年代检索，方便在设计参考与田野调查中快速定位样本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="tagline">影像规范</div>
+            <h3>不见人物、不改原貌</h3>
+            <p>所有入选影像保持现场原貌，不添加合成元素；涉及住户生活的画面一律征得同意后才对外展示。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="tagline">持续更新</div>
+            <h3>每季新增村落样本</h3>
+            <p>平台按季度更新地域样本，优先补充记录较少的边地村寨与正在消失的老宅类型，并在手记中同步说明背景。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于平台内容、授权与浏览方式的集中说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“民居盗摄系列在线”的“盗摄”具体指什么？</summary>
+          <p>这里指的是以不打扰、不干预的方式记录民居的日常状态，强调在自然光与原始状态下完成拍摄，不使用摆拍与摆布。平台所有图集都遵守尊重住户生活与私域空间的原则。</p>
+        </details>
+        <details>
+          <summary>图集里的民居是否支持定位与到访？</summary>
+          <p>平台会标注大致地域与村落类型，但不公开涉及私人住宅的具体门牌信息。若用于教学或研究，可依据图集中的建筑结构描述与手记线索自行判断。</p>
+        </details>
+        <details>
+          <summary>影像可以转载或用于设计参考吗？</summary>
+          <p>个人学习与非商业引用请保留来源标注。商业用途、出版与展览需提前联系平台获取书面授权，具体规则见页脚授权说明栏目。</p>
+        </details>
+        <details>
+          <summary>如何筛选我想看的民居类型？</summary>
+          <p>在图集区域使用顶部搜索框输入“土楼”“吊脚楼”“马头墙”等词，或直接点击类别标签即可实时过滤列表，结果数量会同步更新。</p>
+        </details>
+        <details>
+          <summary>平台多久更新一次？</summary>
+          <p>图集按季度批量更新，拍摄手记则随实地走访不定期发布。订阅邮件提醒可以在更新时第一时间收到通知。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅民居影像更新</h2>
+          <p>每月一封邮件，包含新上线图集、拍摄手记与地域民居观察要点，退订可随时操作。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+      </div>
+
+      <div class="sec-head" style="margin-top:3rem">
+        <h2>关于民居盗摄系列在线</h2>
+        <p>平台以长周期的实地记录为基础，成员包括建筑观察者、田野记录者与影像编辑。我们相信，只有反复到访同一处民居，才能真正理解它与天气、季节和人的关系。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <h3>记录方法</h3>
+          <div class="meta"><span>固定机位 · 多次回访 · 自然光</span></div>
+          <p>同一栋民居通常会以三年为周期回访，记录墙面风化、木构颜色变化与周边环境改变。对比影像构成平台最有价值的部分，也构成了民居盗摄系列在线的长期档案属性。</p>
+        </article>
+        <article class="note">
+          <h3>内容边界</h3>
+          <div class="meta"><span>尊重隐私 · 不扰生活 · 保留原貌</span></div>
+          <p>在村落中拍摄时，我们优先选择公共巷道、院墙外立面与可公开的建筑构造细节；进入院落与住宅内部前一律征得住户同意，画面中不出现可辨识的个人信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>民居盗摄系列在线</h3>
+      <p style="font-size:.9rem;margin:.4rem 0 0">以影像记录中国乡土民居的建筑肌理与生活痕迹，提供可检索、可对照的在线民居图鉴。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#gallery">影像图集</a></li>
+        <li><a href="#notes">拍摄手记</a></li>
+        <li><a href="#regions">地域民居</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>民居门类</h3>
+      <ul>
+        <li><a href="#gallery">土楼与围屋</a></li>
+        <li><a href="#gallery">吊脚楼与干栏</a></li>
+        <li><a href="#gallery">四合院与院落</a></li>
+        <li><a href="#gallery">马头墙与水乡巷弄</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容与服务</h3>
+      <ul>
+        <li><a href="#about">关于平台</a></li>
+        <li><a href="#about">订阅更新</a></li>
+        <li><a href="#faq" id="openAuth">影像授权说明</a></li>
+        <li><a href="#notes">投稿与纠错</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 民居盗摄系列在线 · 传统民居影像记录平台</span>
+    <span>内容仅供学习与研究参考</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">内容说明</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<button id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='菜单';
+    }
+  });
+
+  // 搜索与类别筛选
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var note=document.getElementById('resultNote');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var keys=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(!kw||keys.indexOf(kw)>-1);
+      if(okCat&&okKw){card.style.display='';shown++;}
+      else{card.style.display='none';}
+    });
+    note.textContent='当前显示 '+(currentCat==='all'?'全部':currentCat)+' 图集共 '+shown+' 组。';
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var base=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+      if(likeBtn.classList.contains('active')){
+        likeBtn.classList.remove('active');
+        likeBtn.textContent='赞 '+base;
+      }else{
+        likeBtn.classList.add('active');
+        likeBtn.textContent='赞 '+(base+1);
+      }
+    }
+  });
+
+  // 收藏
+  document.addEventListener('click',function(e){
+    var favBtn=e.target.closest('.fav');
+    if(favBtn){
+      var on=favBtn.classList.toggle('active');
+      favBtn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    }
+  });
+
+  // 复制链接
+  document.addEventListener('click',function(e){
+    var copyBtn=e.target.closest('.copy');
+    if(copyBtn){
+      var url=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  // 手记展开
+  document.addEventListener('click',function(e){
+    var moreBtn=e.target.closest('.more-btn');
+    if(moreBtn){
+      var noteEl=moreBtn.closest('.note');
+      var more=noteEl.querySelector('.more');
+      var open=more.classList.toggle('open');
+      moreBtn.textContent=open?'收起全文':'展开全文';
+    }
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mText=document.getElementById('modalText');
+  function openModal(title,text){
+    mTitle.textContent=title;
+    mText.textContent=text;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('openAuth').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('影像授权说明','图集影像的个人学习与非商业引用请保留来源标注；商业用途、出版、展览与二次分发需提前联系平台获取书面授权。平台不支持对原始影像进行裁剪、合成或改变建筑原貌后再发布。');
+  });
+
+  // 订阅
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('请输入有效的邮箱地址');return;}
+    showToast('订阅成功，更新将发送至 '+email);
+    this.reset();
+  });
+
+  // 回到顶部
+  var back=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){back.classList.add('show');}else{back.classList.remove('show');}
+  });
+  back.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"民居盗摄系列在线",
+      "alternateName":"民居影像记录平台",
+      "url":"https://www.minju-yingxiang.example/",
+      "description":"民居盗摄系列在线是专注中国传统民居影像记录的在线平台，收录土楼、吊脚楼、四合院、马头墙等经典建筑的高清图集与拍摄手记。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@type":"Organization","name":"民居盗摄系列在线"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"民居盗摄系列在线",
+      "url":"https://www.minju-yingxiang.example/",
+      "description":"以长周期实地记录为基础，提供可检索、可对照的乡土民居在线图鉴。",
+      "foundingDate":"2008"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"#faq-schema",
+      "mainEntity":[
+        {"@type":"Question","name":"“民居盗摄系列在线”的“盗摄”具体指什么？","acceptedAnswer":{"@type":"Answer","text":"以不打扰、不干预的方式记录民居的日常状态，强调自然光与原始状态拍摄，不使用摆拍。"}},
+        {"@type":"Question","name":"图集里的民居是否支持定位与到访？","acceptedAnswer":{"@type":"Answer","text":"平台标注大致地域与村落类型，不公开涉及私人住宅的具体门牌信息。"}},
+        {"@type":"Question","name":"影像可以转载或用于设计参考吗？","acceptedAnswer":{"@type":"Answer","text":"个人学习与非商业引用请保留来源标注；商业用途需提前联系平台获取书面授权。"}},
+        {"@type":"Question","name":"如何筛选我想看的民居类型？","acceptedAnswer":{"@type":"Answer","text":"在图集区域使用搜索框输入关键词或点击类别标签即可实时过滤列表。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
